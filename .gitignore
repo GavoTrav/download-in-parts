@@ -1,0 +1,8 @@
+.venv/
+build/
+dist/
+__pycache__/
+*.pyc
+download-in-parts.json
+download-in-parts.json.tmp
+Downloads/
